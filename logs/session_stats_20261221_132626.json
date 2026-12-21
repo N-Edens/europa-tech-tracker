@@ -1,0 +1,9 @@
+{
+  "start_time": "2026-12-21T13:26:00.123944",
+  "errors": 1,
+  "warnings": 2,
+  "articles_processed": 55,
+  "sources_processed": 5,
+  "end_time": "2026-12-21T13:26:26.385569",
+  "duration_seconds": 26.261625
+}
